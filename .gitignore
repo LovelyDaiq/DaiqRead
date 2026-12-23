@@ -1,0 +1,24 @@
+# Visual Studio and generated build output
+.vs/
+Read/Debug/
+Read/Release/
+single-file/
+x64/
+*.obj
+*.pdb
+*.tlog
+*.lastbuildstate
+*.log
+
+# Local generated previews and test executables
+embedded/*.bmp
+reader-tests.exe
+
+# Local deployment archives and runtime bundles
+release/*.zip
+php-reader/
+python-reader/
+dist/
+
+# Local-only reader settings
+reader.ini
